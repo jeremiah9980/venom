@@ -1,24 +1,11 @@
 {
-  "synced_at": "2026-12-05T14:32:05.103578+00:00",
+  "synced_at": "2026-12-05T15:03:39.368467+00:00",
   "teams_synced": [
     "12U"
   ],
   "errors": [],
-  "count": 45,
+  "count": 44,
   "events": [
-    {
-      "id": "87e6b713-7466-480a-b67a-174a03eaa532",
-      "team": "12U",
-      "title": "Texas Venom 12U @ Texas Elite- Cook 12U",
-      "start": "2026-09-05T14:45:00+00:00",
-      "end": "2026-09-05T15:45:00+00:00",
-      "location": "3000 Huber Rd\nSeguin TX",
-      "notes": "Requested both teams, 12U has priority if they can\u2019t make accommodations.",
-      "description": "Requested both teams, 12U has priority if they can\u2019t make accommodations.",
-      "type": "game",
-      "opponent": "Texas Elite- Cook 12U",
-      "url": ""
-    },
     {
       "id": "d9c9b3ef-7458-4f6a-a932-4ccb9ac6e70e",
       "team": "12U",
