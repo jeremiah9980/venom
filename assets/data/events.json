@@ -1,24 +1,11 @@
 {
-  "synced_at": "2026-12-05T21:03:17.590671+00:00",
+  "synced_at": "2026-12-05T21:32:14.092874+00:00",
   "teams_synced": [
     "12U"
   ],
   "errors": [],
-  "count": 42,
+  "count": 41,
   "events": [
-    {
-      "id": "c5ffeba9-62ec-431b-936c-7021d44d4fc9",
-      "team": "12U",
-      "title": "Texas Venom 12U @ TBD Sep 05, 2026",
-      "start": "2026-09-05T21:20:00+00:00",
-      "end": "2026-09-05T22:20:00+00:00",
-      "location": "",
-      "notes": "",
-      "description": "",
-      "type": "game",
-      "opponent": "TBD Sep 05, 2026",
-      "url": ""
-    },
     {
       "id": "2cabf939-13c9-4477-94ce-51a64aaa4586",
       "team": "12U",
