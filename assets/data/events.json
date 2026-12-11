@@ -1,24 +1,11 @@
 {
-  "synced_at": "2026-12-10T14:41:01.434207+00:00",
+  "synced_at": "2026-12-11T07:24:27.626977+00:00",
   "teams_synced": [
     "12U"
   ],
   "errors": [],
-  "count": 40,
+  "count": 39,
   "events": [
-    {
-      "id": "76ed64ed-e8a4-4728-91c3-f79532fc081d",
-      "team": "12U",
-      "title": "Texas Venom 12U Practice",
-      "start": "2026-09-10T23:00:00+00:00",
-      "end": "2026-09-11T02:00:00+00:00",
-      "location": "3320 Westinghouse Rd\nGeorgetown TX",
-      "notes": "Shorts and purple tops",
-      "description": "Shorts and purple tops",
-      "type": "practice",
-      "opponent": null,
-      "url": ""
-    },
     {
       "id": "810f8f1c-a4f7-4f9b-95ed-2d34d66c70d2",
       "team": "12U",
