@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T05:52:57.668863+00:00",
+  "generated_at": "2026-12-16T17:04:17.056366+00:00",
   "source": "NCS Fastpitch team pages",
   "tracked_teams_only": true,
   "teams": {
     "12u": {
       "team_key": "12u",
-      "generated_at": "2026-12-16T05:52:58.730405+00:00",
+      "generated_at": "2026-12-16T17:04:17.575203+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "12u",
@@ -53,7 +53,7 @@
     },
     "14u": {
       "team_key": "14u",
-      "generated_at": "2026-12-16T05:52:59.691144+00:00",
+      "generated_at": "2026-12-16T17:04:17.974183+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "14u",
@@ -68,7 +68,7 @@
       "events": [
         {
           "event_id": "13257",
-          "title": "5GG NCS WINTER NATIONALS MVP EVENT..NO 8AM GAMES..GAME BALLS PROVIDED",
+          "title": "4th ANNUAL NCS WINTER NATIONALS!! NO 8AM GAMES.. GAME BALLS PROVIDED",
           "event_type": "Double Points Qualifier",
           "format": "5GG",
           "start_date": "2027-02-27",
@@ -89,7 +89,8 @@
             "8U \u00b7 9U \u00b7 10U \u00b7 12U \u00b7 14U",
             "MVP",
             "HIGHTOWER",
-            "5GG"
+            "5GG",
+            "TURF"
           ],
           "verify_division": false,
           "source_url": "https://www.playncs.com/fastpitch/Events/Details/13257/warm-up-into-fall-part-1-5gg-70-minutes-games"
