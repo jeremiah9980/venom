@@ -17,12 +17,12 @@
     },
     {
       "id": 13874,
-      "name": "HOMERUN DERBY 6GG 70 MIN POOL 14u",
+      "name": "HOMERUN DERBY 6GG 70 MIN POOL",
       "dates": "Aug 22",
       "location": "",
       "division": "14U",
       "registered_teams": null,
-      "url": "https://www.playncs.com/fastpitch/Events/Details/13874/homerun-derby-6gg-70-min-pool-14u"
+      "url": "https://www.playncs.com/fastpitch/Events/Details/13874/homerun-derby-6gg-70-min-pool"
     },
     {
       "id": 13209,
@@ -72,7 +72,7 @@
   ],
   "sync_status": "waiting_for_schedule",
   "sync_message": "No 14U OPEN schedule has been published on NCS yet. The dashboard will update automatically once a tournament is posted.",
-  "generated_at": "2026-12-17T14:54:14.276675+00:00",
+  "generated_at": "2026-12-17T15:08:37.071423+00:00",
   "event": {
     "name": "",
     "division": "14U",
