@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T17:15:31.091669+00:00",
+  "generated_at": "2026-12-17T19:15:23.329237+00:00",
   "source": "NCS Fastpitch team pages",
   "tracked_teams_only": true,
   "teams": {
     "12u": {
       "team_key": "12u",
-      "generated_at": "2026-12-17T17:15:31.815443+00:00",
+      "generated_at": "2026-12-17T19:15:23.912973+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "12u",
@@ -53,7 +53,7 @@
     },
     "14u": {
       "team_key": "14u",
-      "generated_at": "2026-12-17T17:15:32.280300+00:00",
+      "generated_at": "2026-12-17T19:15:24.216185+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "14u",
