@@ -1,24 +1,11 @@
 {
-  "synced_at": "2026-12-19T19:32:27.424697+00:00",
+  "synced_at": "2026-12-19T20:03:49.459640+00:00",
   "teams_synced": [
     "12U"
   ],
   "errors": [],
-  "count": 34,
+  "count": 33,
   "events": [
-    {
-      "id": "9f617285-571d-486b-acb8-baa32ee69a99",
-      "team": "12U",
-      "title": "Texas Venom 12U @ Blaze 2033 12U",
-      "start": "2026-09-19T19:15:00+00:00",
-      "end": "2026-09-19T20:15:00+00:00",
-      "location": "",
-      "notes": "",
-      "description": "",
-      "type": "game",
-      "opponent": "Blaze 2033 12U",
-      "url": ""
-    },
     {
       "id": "0ce920e1-e38e-471b-b291-a3ed7e2a4e56",
       "team": "12U",
