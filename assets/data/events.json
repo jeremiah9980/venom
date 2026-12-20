@@ -1,24 +1,11 @@
 {
-  "synced_at": "2026-12-20T18:33:03.098462+00:00",
+  "synced_at": "2026-12-20T19:02:43.481307+00:00",
   "teams_synced": [
     "12U"
   ],
   "errors": [],
-  "count": 31,
+  "count": 30,
   "events": [
-    {
-      "id": "fc886cb9-52c3-4497-8ca4-3e9bfc732ac5",
-      "team": "12U",
-      "title": "Texas Venom 12U @ Unbreakable 12U",
-      "start": "2026-09-20T18:30:00+00:00",
-      "end": "2026-09-20T19:30:00+00:00",
-      "location": "",
-      "notes": "",
-      "description": "",
-      "type": "game",
-      "opponent": "Unbreakable 12U",
-      "url": ""
-    },
     {
       "id": "94d5a9fb-4142-486a-8254-cf7fc9106804",
       "team": "12U",
