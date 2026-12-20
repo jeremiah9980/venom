@@ -1,24 +1,11 @@
 {
-  "synced_at": "2026-12-20T20:33:37.332859+00:00",
+  "synced_at": "2026-12-20T21:03:34.533239+00:00",
   "teams_synced": [
     "12U"
   ],
   "errors": [],
-  "count": 30,
+  "count": 29,
   "events": [
-    {
-      "id": "94d5a9fb-4142-486a-8254-cf7fc9106804",
-      "team": "12U",
-      "title": "Texas Venom 12U @ 12u Warhawks Fastpitch",
-      "start": "2026-09-20T20:15:00+00:00",
-      "end": "2026-09-20T21:15:00+00:00",
-      "location": "",
-      "notes": "",
-      "description": "",
-      "type": "game",
-      "opponent": "12u Warhawks Fastpitch",
-      "url": ""
-    },
     {
       "id": "84f2896d-5418-4a25-8c3d-10020c6a213d",
       "team": "12U",
