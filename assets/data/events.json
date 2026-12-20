@@ -1,24 +1,11 @@
 {
-  "synced_at": "2026-12-20T17:04:16.418125+00:00",
+  "synced_at": "2026-12-20T17:32:13.738192+00:00",
   "teams_synced": [
     "12U"
   ],
   "errors": [],
-  "count": 32,
+  "count": 31,
   "events": [
-    {
-      "id": "7c03c190-9a7c-4180-923b-24795833c0ba",
-      "team": "12U",
-      "title": "Texas Venom 12U @ CTX Bombers 2k15 12U",
-      "start": "2026-09-20T17:30:00+00:00",
-      "end": "2026-09-20T18:30:00+00:00",
-      "location": "",
-      "notes": "",
-      "description": "",
-      "type": "game",
-      "opponent": "CTX Bombers 2k15 12U",
-      "url": ""
-    },
     {
       "id": "fc886cb9-52c3-4497-8ca4-3e9bfc732ac5",
       "team": "12U",
