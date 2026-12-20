@@ -1,24 +1,11 @@
 {
-  "synced_at": "2026-12-20T12:33:12.002090+00:00",
+  "synced_at": "2026-12-20T13:03:25.889269+00:00",
   "teams_synced": [
     "12U"
   ],
   "errors": [],
-  "count": 33,
+  "count": 32,
   "events": [
-    {
-      "id": "0ce920e1-e38e-471b-b291-a3ed7e2a4e56",
-      "team": "12U",
-      "title": "Texas Venom 12U @ Corespeed Fastpitch 12U",
-      "start": "2026-09-20T13:00:00+00:00",
-      "end": "2026-09-20T14:00:00+00:00",
-      "location": "",
-      "notes": "All purples",
-      "description": "All purples",
-      "type": "game",
-      "opponent": "Corespeed Fastpitch 12U",
-      "url": ""
-    },
     {
       "id": "7c03c190-9a7c-4180-923b-24795833c0ba",
       "team": "12U",
