@@ -1,11 +1,11 @@
 window.TEXAS_VENOM_NCS = {
-  "generated_at": "2026-12-21T11:15:59.654989+00:00",
+  "generated_at": "2026-12-21T12:20:34.125744+00:00",
   "source": "NCS Fastpitch team pages",
   "tracked_teams_only": true,
   "teams": {
     "12u": {
       "team_key": "12u",
-      "generated_at": "2026-12-21T11:16:00.290609+00:00",
+      "generated_at": "2026-12-21T12:20:34.607676+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "12u",
@@ -53,7 +53,7 @@ window.TEXAS_VENOM_NCS = {
     },
     "14u": {
       "team_key": "14u",
-      "generated_at": "2026-12-21T11:16:00.747552+00:00",
+      "generated_at": "2026-12-21T12:20:35.104376+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "14u",
