@@ -1,24 +1,11 @@
 {
-  "synced_at": "2026-12-22T22:32:39.239500+00:00",
+  "synced_at": "2026-12-22T23:03:50.209666+00:00",
   "teams_synced": [
     "12U"
   ],
   "errors": [],
-  "count": 29,
+  "count": 28,
   "events": [
-    {
-      "id": "84f2896d-5418-4a25-8c3d-10020c6a213d",
-      "team": "12U",
-      "title": "Texas Venom 12U Practice",
-      "start": "2026-09-22T22:30:00+00:00",
-      "end": "2026-09-23T00:00:00+00:00",
-      "location": "451 Perry Mayfield Blvd\nRound Rock TX",
-      "notes": "Softball Field South\n\nAll Black bottoms\nGrey Tops",
-      "description": "Softball Field South\n\nAll Black bottoms\nGrey Tops",
-      "type": "practice",
-      "opponent": null,
-      "url": ""
-    },
     {
       "id": "acb4bfd6-937d-44f3-8805-eb0463ee1117",
       "team": "12U",
