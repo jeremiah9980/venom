@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T12:20:36.723823+00:00",
+  "generated_at": "2026-12-30T13:16:10.028344+00:00",
   "source": "NCS Fastpitch team pages",
   "tracked_teams_only": true,
   "teams": {
     "12u": {
       "team_key": "12u",
-      "generated_at": "2026-12-30T12:20:37.108097+00:00",
+      "generated_at": "2026-12-30T13:16:10.749815+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "12u",
@@ -43,17 +43,69 @@
           ],
           "verify_division": false,
           "source_url": "https://www.playncs.com/fastpitch/Events/Details/13257/warm-up-into-fall-part-1-5gg-70-minutes-games"
+        },
+        {
+          "event_id": "13594",
+          "title": "3rd Annual Sliding Into Spring",
+          "event_type": "Tournament",
+          "format": "12",
+          "start_date": "2027-03-20",
+          "end_date": "2027-03-21",
+          "date_label": "Mar 20-21, 2027",
+          "location": "Seguin, TX",
+          "director": "Jennifer Anderson",
+          "registered_teams": null,
+          "divisions": [
+            "8U",
+            "10U",
+            "12U",
+            "14U"
+          ],
+          "tags": [
+            "8U \u00b7 10U \u00b7 12U \u00b7 14U",
+            "C-CLASS",
+            "OPEN",
+            "3PSPORTS"
+          ],
+          "verify_division": false,
+          "source_url": "https://www.playncs.com/fastpitch/Events/Details/13594/1-day-saturday-september-to-remember-fall-classic"
+        },
+        {
+          "event_id": "13457",
+          "title": "3P Sports- Heart of Texas Havoc",
+          "event_type": "Tournament",
+          "format": "3",
+          "start_date": "2027-04-03",
+          "end_date": "2027-04-04",
+          "date_label": "Apr 3-4, 2027",
+          "location": "",
+          "director": "Jennifer Anderson",
+          "registered_teams": null,
+          "divisions": [
+            "8U",
+            "10U",
+            "12U",
+            "14U"
+          ],
+          "tags": [
+            "8U \u00b7 10U \u00b7 12U \u00b7 14U",
+            "C-CLASS",
+            "OPEN",
+            "3PSPORTS"
+          ],
+          "verify_division": false,
+          "source_url": "https://www.playncs.com/fastpitch/Events/Details/13457/girls-rule-65-min-pool-6gg-c-and-open"
         }
       ],
       "counts": {
-        "events": 1,
+        "events": 3,
         "verify_division": 0,
         "registered_team_total_shown_by_ncs": 0
       }
     },
     "14u": {
       "team_key": "14u",
-      "generated_at": "2026-12-30T12:20:37.353971+00:00",
+      "generated_at": "2026-12-30T13:16:11.376194+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "14u",
@@ -94,10 +146,62 @@
           ],
           "verify_division": false,
           "source_url": "https://www.playncs.com/fastpitch/Events/Details/13257/warm-up-into-fall-part-1-5gg-70-minutes-games"
+        },
+        {
+          "event_id": "13874",
+          "title": "MM Sports - Bloom & Boom!",
+          "event_type": "Tournament",
+          "format": "2",
+          "start_date": "2027-03-27",
+          "end_date": "2027-03-28",
+          "date_label": "Mar 27-28, 2027",
+          "location": "GEORGETOWN, TX",
+          "director": "Shelby Monk",
+          "registered_teams": null,
+          "divisions": [
+            "8U",
+            "10U",
+            "12U",
+            "14U"
+          ],
+          "tags": [
+            "8U \u00b7 10U \u00b7 12U \u00b7 14U",
+            "MM SPORTS",
+            "4GG",
+            "SEEDED"
+          ],
+          "verify_division": false,
+          "source_url": "https://www.playncs.com/fastpitch/Events/Details/13874/homerun-derby-6gg-70-min-pool"
+        },
+        {
+          "event_id": "13209",
+          "title": "MM Sports - Rooted in the Game",
+          "event_type": "Tournament",
+          "format": "1",
+          "start_date": "2027-04-24",
+          "end_date": "2027-04-25",
+          "date_label": "Apr 24-25, 2027",
+          "location": "",
+          "director": "Shelby Monk",
+          "registered_teams": null,
+          "divisions": [
+            "8U",
+            "10U",
+            "12U",
+            "14U"
+          ],
+          "tags": [
+            "8U \u00b7 10U \u00b7 12U \u00b7 14U",
+            "MM SPORTS",
+            "4GG",
+            "SEEDED"
+          ],
+          "verify_division": false,
+          "source_url": "https://www.playncs.com/fastpitch/Events/Details/13209/3p-sports-september-sapphire-crossroads-showdown-double-points"
         }
       ],
       "counts": {
-        "events": 1,
+        "events": 3,
         "verify_division": 0,
         "registered_team_total_shown_by_ncs": 0
       }
