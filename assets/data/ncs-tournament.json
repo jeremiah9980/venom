@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:10:59.919423+00:00",
+  "generated_at": "2026-12-30T13:24:50.966129+00:00",
   "source": "PlayNCS event schedule pages (per tracked team)",
   "feeds": [
     {
@@ -677,7 +677,7 @@
       "schedule_url": "https://www.playncs.com/fastpitch/Events/Schedule/13257/warm-up-into-fall-part-1-5gg-70-minutes-games?division=14U%20OPEN",
       "games": [
         {
-          "id": "72a4a1ba385b",
+          "id": "0d6a5955fd03",
           "stage": "pool",
           "round": "Pool Play",
           "date": "Sat",
@@ -685,20 +685,20 @@
           "field": "",
           "status": "scheduled",
           "home": {
-            "name": "Team Rollin 14u",
+            "name": "Team Rollin 14u Black",
             "score": null,
-            "url": "https://www.playncs.com/fastpitch/Teams/Details/89041/team-rollin-14u"
+            "url": "https://www.playncs.com/fastpitch/Teams/Details/89041/team-rollin-14u-black"
           },
           "away": {
             "name": "Austin Crush 14U",
             "score": null,
             "url": "https://www.playncs.com/fastpitch/Teams/Details/88401/austin-crush-14u"
           },
-          "source_text": "1 | Game 1 | Sat 8:00 AM | Sat 8:00 AM | JO Wilson Sports Complex (Bertram) Softball Field | JO Wilson Sports Complex (Bertram) Softball Field | 1 | Team Rollin 14u | 1 - 5 | 5 | Austin Crush 14U",
+          "source_text": "1 | Game 1 | Sat 8:00 AM | Sat 8:00 AM | JO Wilson Sports Complex (Bertram) Softball Field | JO Wilson Sports Complex (Bertram) Softball Field | 1 | Team Rollin 14u Black | 1 - 5 | 5 | Austin Crush 14U",
           "game_number": 1
         },
         {
-          "id": "52307c49d8ee",
+          "id": "cf19e966ea88",
           "stage": "pool",
           "round": "Pool Play",
           "date": "Sat",
@@ -711,11 +711,11 @@
             "url": "https://www.playncs.com/fastpitch/Teams/Details/89161/texas-bombersctx-salado"
           },
           "away": {
-            "name": "Team Rollin 14u",
+            "name": "Team Rollin 14u Black",
             "score": null,
-            "url": "https://www.playncs.com/fastpitch/Teams/Details/89041/team-rollin-14u"
+            "url": "https://www.playncs.com/fastpitch/Teams/Details/89041/team-rollin-14u-black"
           },
-          "source_text": "2 | Game 2 | Sat 9:25 AM | Sat 9:25 AM | JO Wilson Sports Complex (Bertram) Softball Field | JO Wilson Sports Complex (Bertram) Softball Field | 5 | Texas BombersCTX-Salado | 5 - 3 | 3 | Team Rollin 14u",
+          "source_text": "2 | Game 2 | Sat 9:25 AM | Sat 9:25 AM | JO Wilson Sports Complex (Bertram) Softball Field | JO Wilson Sports Complex (Bertram) Softball Field | 5 | Texas BombersCTX-Salado | 5 - 3 | 3 | Team Rollin 14u Black",
           "game_number": 2
         },
         {
@@ -782,7 +782,7 @@
           "game_number": 5
         },
         {
-          "id": "5dd48ca63ace",
+          "id": "b4d74820dd4d",
           "stage": "pool",
           "round": "Pool Play",
           "date": "Sat",
@@ -795,11 +795,11 @@
             "url": "https://www.playncs.com/fastpitch/Teams/Details/89357/vikings-fastpitch"
           },
           "away": {
-            "name": "Team Rollin 14u",
+            "name": "Team Rollin 14u Black",
             "score": null,
-            "url": "https://www.playncs.com/fastpitch/Teams/Details/89041/team-rollin-14u"
+            "url": "https://www.playncs.com/fastpitch/Teams/Details/89041/team-rollin-14u-black"
           },
-          "source_text": "6 | Game 6 | Sat 3:05 PM | Sat 3:05 PM | JO Wilson Sports Complex (Bertram) Softball Field | JO Wilson Sports Complex (Bertram) Softball Field | 0 | Vikings Fastpitch | 0 - 10 | 10 | Team Rollin 14u",
+          "source_text": "6 | Game 6 | Sat 3:05 PM | Sat 3:05 PM | JO Wilson Sports Complex (Bertram) Softball Field | JO Wilson Sports Complex (Bertram) Softball Field | 0 | Vikings Fastpitch | 0 - 10 | 10 | Team Rollin 14u Black",
           "game_number": 6
         },
         {
@@ -1139,7 +1139,7 @@
           "game_number": 22
         },
         {
-          "id": "cb329b1a05e7",
+          "id": "48b2b2866e92",
           "stage": "pool",
           "round": "Pool Play",
           "date": "Sun",
@@ -1152,15 +1152,15 @@
             "url": "https://www.playncs.com/fastpitch/Teams/Details/90174/buzz-14u-gold-futures"
           },
           "away": {
-            "name": "Team Rollin 14u",
+            "name": "Team Rollin 14u Black",
             "score": null,
-            "url": "https://www.playncs.com/fastpitch/Teams/Details/89041/team-rollin-14u"
+            "url": "https://www.playncs.com/fastpitch/Teams/Details/89041/team-rollin-14u-black"
           },
-          "source_text": "23 | Game 23 | Sun 3:05 PM | Sun 3:05 PM | JO Wilson Sports Complex (Bertram) Softball Field | JO Wilson Sports Complex (Bertram) Softball Field | 2 | Buzz 14U Gold Futures | 2 - 2 | 2 | Team Rollin 14u",
+          "source_text": "23 | Game 23 | Sun 3:05 PM | Sun 3:05 PM | JO Wilson Sports Complex (Bertram) Softball Field | JO Wilson Sports Complex (Bertram) Softball Field | 2 | Buzz 14U Gold Futures | 2 - 2 | 2 | Team Rollin 14u Black",
           "game_number": 23
         },
         {
-          "id": "3dd149ab0b44",
+          "id": "023e777c4d5b",
           "stage": "pool",
           "round": "Pool Play",
           "date": "Sun",
@@ -1168,16 +1168,16 @@
           "field": "",
           "status": "scheduled",
           "home": {
-            "name": "Team Rollin 14u",
+            "name": "Team Rollin 14u Black",
             "score": null,
-            "url": "https://www.playncs.com/fastpitch/Teams/Details/89041/team-rollin-14u"
+            "url": "https://www.playncs.com/fastpitch/Teams/Details/89041/team-rollin-14u-black"
           },
           "away": {
             "name": "Drip Select Frey",
             "score": null,
             "url": "https://www.playncs.com/fastpitch/Teams/Details/89172/drip-select-frey"
           },
-          "source_text": "24 | Game 24 | Sun 4:30 PM | Sun 4:30 PM | JO Wilson Sports Complex (Bertram) Softball Field | JO Wilson Sports Complex (Bertram) Softball Field | 8 | Team Rollin 14u | 8 - 3 | 3 | Drip Select Frey",
+          "source_text": "24 | Game 24 | Sun 4:30 PM | Sun 4:30 PM | JO Wilson Sports Complex (Bertram) Softball Field | JO Wilson Sports Complex (Bertram) Softball Field | 8 | Team Rollin 14u Black | 8 - 3 | 3 | Drip Select Frey",
           "game_number": 24
         },
         {
