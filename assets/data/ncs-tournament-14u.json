@@ -7,15 +7,6 @@
   },
   "upcoming_tournaments": [
     {
-      "id": 13257,
-      "name": "Warm up into Fall Part 1 5GG 70 minutes games",
-      "dates": "Aug 22",
-      "location": "",
-      "division": "14U",
-      "registered_teams": null,
-      "url": "https://www.playncs.com/fastpitch/Events/Details/13257/warm-up-into-fall-part-1-5gg-70-minutes-games"
-    },
-    {
       "id": 13874,
       "name": "HOMERUN DERBY 6GG 70 MIN POOL",
       "dates": "Aug 22",
@@ -77,11 +68,20 @@
       "division": "8U · 10U · 12U · 14U",
       "registered_teams": null,
       "url": "https://www.playncs.com/fastpitch/Events/Details/14822/mm-sports-bloom-boom"
+    },
+    {
+      "id": 14824,
+      "name": "MM Sports - Rooted in the Game",
+      "dates": "Apr 24-25",
+      "location": "Lorena, TX",
+      "division": "8U · 10U · 12U · 14U",
+      "registered_teams": null,
+      "url": "https://www.playncs.com/fastpitch/Events/Details/14824/mm-sports-rooted-in-the-game"
     }
   ],
   "sync_status": "waiting_for_schedule",
   "sync_message": "No 14U OPEN schedule has been published on NCS yet. The dashboard will update automatically once a tournament is posted.",
-  "generated_at": "2026-12-30T12:56:55.015851+00:00",
+  "generated_at": "2026-12-30T13:11:00.133059+00:00",
   "event": {
     "name": "",
     "division": "14U",
