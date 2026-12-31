@@ -1,6 +1,6 @@
 {
   "team_key": "12u",
-  "generated_at": "2026-12-31T05:16:18.102384+00:00",
+  "generated_at": "2026-12-31T06:24:29.440886+00:00",
   "source": "NCS Fastpitch team page",
   "team": {
     "key": "12u",
@@ -17,7 +17,7 @@
       "event_id": "13257",
       "title": "3P Sports- The Spur City Stampede",
       "event_type": "Tournament",
-      "format": "14",
+      "format": "15",
       "start_date": "2027-02-20",
       "end_date": "2027-02-21",
       "date_label": "Feb 20-21, 2027",
