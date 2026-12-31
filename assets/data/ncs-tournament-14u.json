@@ -7,6 +7,24 @@
   },
   "upcoming_tournaments": [
     {
+      "id": 13209,
+      "name": "3P Sports - September Sapphire CROSSROADS Showdown **DOUBLE POINTS**",
+      "dates": "Aug 22",
+      "location": "",
+      "division": "14U",
+      "registered_teams": null,
+      "url": "https://www.playncs.com/fastpitch/Events/Details/13209/3p-sports-september-sapphire-crossroads-showdown-double-points"
+    },
+    {
+      "id": 13598,
+      "name": "********* OCTOBERFEST ********",
+      "dates": "Aug 22",
+      "location": "",
+      "division": "14U",
+      "registered_teams": null,
+      "url": "https://www.playncs.com/fastpitch/Events/Details/13598/octoberfest"
+    },
+    {
       "id": 14064,
       "name": "3P Sports - HEROES CLASSIC: Honoring First Responders",
       "dates": "Aug 22",
@@ -34,15 +52,6 @@
       "url": "https://www.playncs.com/fastpitch/Events/Details/15167/4th-annual-ncs-winter-nationals-no-8am-games-game-balls-provided"
     },
     {
-      "id": 14822,
-      "name": "MM Sports - Bloom & Boom!",
-      "dates": "Mar 27-28",
-      "location": "Taylor, TX",
-      "division": "8U · 10U · 12U · 14U",
-      "registered_teams": null,
-      "url": "https://www.playncs.com/fastpitch/Events/Details/14822/mm-sports-bloom-boom"
-    },
-    {
       "id": 15474,
       "name": "MM Sports - Bloom & Boom!",
       "dates": "Mar 27-28",
@@ -50,15 +59,6 @@
       "division": "8U · 10U · 12U · 14U",
       "registered_teams": null,
       "url": "https://www.playncs.com/fastpitch/Events/Details/15474/mm-sports-bloom-boom"
-    },
-    {
-      "id": 14824,
-      "name": "MM Sports - Rooted in the Game",
-      "dates": "Apr 24-25",
-      "location": "Lorena, TX",
-      "division": "8U · 10U · 12U · 14U",
-      "registered_teams": null,
-      "url": "https://www.playncs.com/fastpitch/Events/Details/14824/mm-sports-rooted-in-the-game"
     },
     {
       "id": 15475,
@@ -81,7 +81,7 @@
   ],
   "sync_status": "waiting_for_schedule",
   "sync_message": "No 14U OPEN schedule has been published on NCS yet. The dashboard will update automatically once a tournament is posted.",
-  "generated_at": "2026-12-31T02:27:50.183119+00:00",
+  "generated_at": "2026-12-31T02:37:05.438773+00:00",
   "event": {
     "name": "",
     "division": "14U",
