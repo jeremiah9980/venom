@@ -1,11 +1,11 @@
 window.TEXAS_VENOM_NCS = {
-  "generated_at": "2026-12-31T16:16:56.343588+00:00",
+  "generated_at": "2026-12-31T17:15:25.979483+00:00",
   "source": "NCS Fastpitch team pages",
   "tracked_teams_only": true,
   "teams": {
     "12u": {
       "team_key": "12u",
-      "generated_at": "2026-12-31T16:16:57.071138+00:00",
+      "generated_at": "2026-12-31T17:15:26.730693+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "12u",
@@ -22,7 +22,7 @@ window.TEXAS_VENOM_NCS = {
           "event_id": "13257",
           "title": "3P Sports- The Spur City Stampede",
           "event_type": "Tournament",
-          "format": "15",
+          "format": "16",
           "start_date": "2027-02-20",
           "end_date": "2027-02-21",
           "date_label": "Feb 20-21, 2027",
@@ -105,7 +105,7 @@ window.TEXAS_VENOM_NCS = {
     },
     "14u": {
       "team_key": "14u",
-      "generated_at": "2026-12-31T16:16:57.658550+00:00",
+      "generated_at": "2026-12-31T17:15:27.359178+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "14u",
