@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T02:19:54.799687+00:00",
+  "generated_at": "2026-12-31T03:18:37.631462+00:00",
   "source": "NCS Fastpitch team pages",
   "tracked_teams_only": true,
   "teams": {
     "12u": {
       "team_key": "12u",
-      "generated_at": "2026-12-31T02:19:55.347812+00:00",
+      "generated_at": "2026-12-31T03:18:38.084312+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "12u",
@@ -105,7 +105,7 @@
     },
     "14u": {
       "team_key": "14u",
-      "generated_at": "2026-12-31T02:19:55.709498+00:00",
+      "generated_at": "2026-12-31T03:18:38.390876+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "14u",
@@ -156,7 +156,7 @@
           "end_date": "2027-03-28",
           "date_label": "Mar 27-28, 2027",
           "location": "GEORGETOWN, TX",
-          "director": "Shelby Monk",
+          "director": "Jennifer Anderson",
           "registered_teams": null,
           "divisions": [
             "8U",
@@ -166,9 +166,10 @@
           ],
           "tags": [
             "8U \u00b7 10U \u00b7 12U \u00b7 14U",
-            "MM SPORTS",
-            "4GG",
-            "SEEDED"
+            "C-CLASS",
+            "OPEN",
+            "3PSPORTS",
+            "MM SPORTS"
           ],
           "verify_division": false,
           "source_url": "https://www.playncs.com/fastpitch/Events/Details/13874/homerun-derby-6gg-70-min-pool"
@@ -182,7 +183,7 @@
           "end_date": "2027-04-25",
           "date_label": "Apr 24-25, 2027",
           "location": "",
-          "director": "Shelby Monk",
+          "director": "Jennifer Anderson",
           "registered_teams": null,
           "divisions": [
             "8U",
@@ -192,9 +193,10 @@
           ],
           "tags": [
             "8U \u00b7 10U \u00b7 12U \u00b7 14U",
-            "MM SPORTS",
-            "4GG",
-            "SEEDED"
+            "C-CLASS",
+            "OPEN",
+            "3PSPORTS",
+            "MM SPORTS"
           ],
           "verify_division": false,
           "source_url": "https://www.playncs.com/fastpitch/Events/Details/13209/3p-sports-september-sapphire-crossroads-showdown-double-points"
