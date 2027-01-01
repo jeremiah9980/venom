@@ -1,11 +1,11 @@
 window.TEXAS_VENOM_NCS = {
-  "generated_at": "2027-01-01T19:15:28.290016+00:00",
+  "generated_at": "2027-01-01T20:15:24.766592+00:00",
   "source": "NCS Fastpitch team pages",
   "tracked_teams_only": true,
   "teams": {
     "12u": {
       "team_key": "12u",
-      "generated_at": "2027-01-01T19:15:28.919700+00:00",
+      "generated_at": "2027-01-01T20:15:25.363457+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "12u",
@@ -105,7 +105,7 @@ window.TEXAS_VENOM_NCS = {
     },
     "14u": {
       "team_key": "14u",
-      "generated_at": "2027-01-01T19:15:29.416051+00:00",
+      "generated_at": "2027-01-01T20:15:25.796100+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "14u",
@@ -205,7 +205,7 @@ window.TEXAS_VENOM_NCS = {
           "event_id": "13598",
           "title": "DAWG... GONE... PUUUURFECT TOURNAMENT 6GG",
           "event_type": "Tournament",
-          "format": "8",
+          "format": "9",
           "start_date": "2027-05-22",
           "end_date": "2027-05-23",
           "date_label": "May 22-23",

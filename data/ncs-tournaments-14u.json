@@ -1,6 +1,6 @@
 {
   "team_key": "14u",
-  "generated_at": "2027-01-01T19:15:29.416051+00:00",
+  "generated_at": "2027-01-01T20:15:25.796100+00:00",
   "source": "NCS Fastpitch team page",
   "team": {
     "key": "14u",
@@ -100,7 +100,7 @@
       "event_id": "13598",
       "title": "DAWG... GONE... PUUUURFECT TOURNAMENT 6GG",
       "event_type": "Tournament",
-      "format": "8",
+      "format": "9",
       "start_date": "2027-05-22",
       "end_date": "2027-05-23",
       "date_label": "May 22-23",
