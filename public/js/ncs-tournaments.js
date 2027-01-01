@@ -1,11 +1,11 @@
 window.TEXAS_VENOM_NCS = {
-  "generated_at": "2027-01-01T15:15:39.302849+00:00",
+  "generated_at": "2027-01-01T17:15:25.938266+00:00",
   "source": "NCS Fastpitch team pages",
   "tracked_teams_only": true,
   "teams": {
     "12u": {
       "team_key": "12u",
-      "generated_at": "2027-01-01T15:15:39.997416+00:00",
+      "generated_at": "2027-01-01T17:15:26.583118+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "12u",
@@ -48,7 +48,7 @@ window.TEXAS_VENOM_NCS = {
           "event_id": "13594",
           "title": "3rd Annual Sliding Into Spring",
           "event_type": "Tournament",
-          "format": "12",
+          "format": "13",
           "start_date": "2027-03-20",
           "end_date": "2027-03-21",
           "date_label": "Mar 20-21",
@@ -105,7 +105,7 @@ window.TEXAS_VENOM_NCS = {
     },
     "14u": {
       "team_key": "14u",
-      "generated_at": "2027-01-01T15:15:40.486073+00:00",
+      "generated_at": "2027-01-01T17:15:27.128688+00:00",
       "source": "NCS Fastpitch team page",
       "team": {
         "key": "14u",

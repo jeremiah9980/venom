@@ -1,6 +1,6 @@
 {
   "team_key": "12u",
-  "generated_at": "2027-01-01T15:15:39.997416+00:00",
+  "generated_at": "2027-01-01T17:15:26.583118+00:00",
   "source": "NCS Fastpitch team page",
   "team": {
     "key": "12u",
@@ -43,7 +43,7 @@
       "event_id": "13594",
       "title": "3rd Annual Sliding Into Spring",
       "event_type": "Tournament",
-      "format": "12",
+      "format": "13",
       "start_date": "2027-03-20",
       "end_date": "2027-03-21",
       "date_label": "Mar 20-21",
