@@ -1,6 +1,6 @@
 {
   "team_key": "12u",
-  "generated_at": "2027-01-02T16:15:22.931484+00:00",
+  "generated_at": "2027-01-02T18:15:51.595881+00:00",
   "source": "NCS Fastpitch team page",
   "team": {
     "key": "12u",
@@ -70,7 +70,7 @@
       "event_id": "13457",
       "title": "3P Sports- Heart of Texas Havoc",
       "event_type": "Tournament",
-      "format": "5",
+      "format": "6",
       "start_date": "2027-04-03",
       "end_date": "2027-04-04",
       "date_label": "Apr 3-4",
