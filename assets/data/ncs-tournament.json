@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:10:42.179381+00:00",
+  "generated_at": "2027-01-02T03:26:52.158507+00:00",
   "source": "PlayNCS event schedule pages (per tracked team)",
   "feeds": [
     {
@@ -12,7 +12,7 @@
       },
       "event": {
         "id": "13257",
-        "name": "3P Sports- The Spur City Stampede",
+        "name": "MM Sports - Cold Front Classic",
         "start_date": "2027-02-20",
         "end_date": "2027-02-21",
         "location": "Bertram, TX",
@@ -1315,7 +1315,7 @@
   ],
   "event": {
     "id": "13257",
-    "name": "3P Sports- The Spur City Stampede",
+    "name": "MM Sports - Cold Front Classic",
     "start_date": "2027-02-20",
     "end_date": "2027-02-21",
     "location": "Bertram, TX",
