@@ -1,6 +1,6 @@
 {
   "team_key": "12u",
-  "generated_at": "2027-01-02T02:19:14.410214+00:00",
+  "generated_at": "2027-01-02T03:16:34.273264+00:00",
   "source": "NCS Fastpitch team page",
   "team": {
     "key": "12u",
@@ -15,9 +15,9 @@
   "events": [
     {
       "event_id": "13257",
-      "title": "3P Sports- The Spur City Stampede",
+      "title": "MM Sports - Cold Front Classic",
       "event_type": "Tournament",
-      "format": "16",
+      "format": "5",
       "start_date": "2027-02-20",
       "end_date": "2027-02-21",
       "date_label": "Feb 20-21",
@@ -34,7 +34,8 @@
         "8U \u00b7 10U \u00b7 12U \u00b7 14U",
         "C-CLASS",
         "OPEN",
-        "3PSPORTS"
+        "3PSPORTS",
+        "MM SPORTS"
       ],
       "verify_division": false,
       "source_url": "https://www.playncs.com/fastpitch/Events/Details/13257/warm-up-into-fall-part-1-5gg-70-minutes-games"
